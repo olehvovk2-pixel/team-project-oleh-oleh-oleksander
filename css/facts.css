@@ -1,0 +1,29 @@
+:root { --green: #08783f; --green-dark: #06482b; --cream: #f7faf7; }
+
+body { margin: 0; background: var(--cream); color: #183127; font-family: "Segoe UI", Arial, sans-serif; }
+.navbar { background: white; border-bottom: 1px solid #dde8e1; }
+.navbar-brand { color: var(--green-dark); }
+.nav-link { color: #4a6356; font-weight: 700; }
+.nav-link:hover, .navbar-nav .nav-link.active { color: var(--green) !important; }
+
+.page-header { min-height: 330px; display: flex; align-items: center; background: linear-gradient(90deg, rgba(6,72,43,.96), rgba(8,120,63,.72)), url("../images/ronaldo-main.jpg") center 32% / cover no-repeat; color: white; }
+.page-header p { margin: 0 0 10px; letter-spacing: .18em; font-weight: 800; }
+.page-header h1 { margin: 0; font-family: Georgia, serif; font-size: clamp(3.5rem, 8vw, 6rem); }
+
+.facts-section { padding-top: 70px; padding-bottom: 80px; }
+.fact-card { height: 100%; min-height: 230px; padding: 28px; border: 1px solid #dbe8df; border-radius: 14px; background: white; box-shadow: 0 12px 35px rgba(27,84,53,.07); }
+.fact-card strong { display: block; color: var(--green); font-family: Georgia, serif; font-size: 4rem; line-height: 1; }
+.fact-card h2 { margin: 14px 0 10px; font-size: 1.25rem; }
+.fact-card p { margin: 0; color: #617066; line-height: 1.6; }
+
+.career-facts { margin-top: 70px; padding: 38px; border-radius: 14px; background: white; }
+.career-facts h2 { margin-bottom: 24px; color: var(--green-dark); font-family: Georgia, serif; font-size: 2.5rem; }
+.timeline p { display: grid; grid-template-columns: 90px 1fr; gap: 16px; margin: 0; padding: 14px 0; border-bottom: 1px solid #dfeae3; }
+.timeline p:last-child { border-bottom: 0; }
+.timeline strong { color: var(--green); }
+
+.facts-navigation { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 45px; }
+.facts-navigation a { padding: 11px 18px; border: 1px solid #bcd4c5; border-radius: 999px; color: var(--green-dark); font-weight: 800; text-decoration: none; }
+.facts-navigation a:hover { background: var(--green); color: white; }
+
+@media (max-width: 575px) { .timeline p { grid-template-columns: 70px 1fr; } }

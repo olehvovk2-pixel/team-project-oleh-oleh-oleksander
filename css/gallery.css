@@ -1,0 +1,70 @@
+:root {
+    --green: #08783f;
+    --green-dark: #06482b;
+    --green-light: #dff3e7;
+    --cream: #f7faf7;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; background: var(--cream); color: #183127; font-family: "Segoe UI", Arial, sans-serif; }
+.navbar { background: rgba(255, 255, 255, 0.97); border-bottom: 1px solid #dde8e1; }
+.navbar-brand { color: var(--green-dark); letter-spacing: 0.08em; }
+.navbar-brand:hover { color: var(--green); }
+.brand-mark { display: inline-grid; place-items: center; width: 46px; height: 46px; margin-right: 8px; border-radius: 50%; background: var(--green); color: white; letter-spacing: 0; }
+.nav-link { color: #4a6356; font-weight: 700; margin-left: 12px; }
+.nav-link:hover, .navbar-nav .nav-link.active { color: var(--green) !important; }
+.navbar-toggler { border-color: #aabeb2; }
+.navbar-toggler-icon { filter: invert(30%) sepia(55%) saturate(700%) hue-rotate(105deg); }
+
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(90deg, rgba(6, 72, 43, 0.96) 0%, rgba(8, 120, 63, 0.78) 52%, rgba(8, 120, 63, 0.2) 100%), url("../images/ronaldo-hero.jpg") center 28% / cover no-repeat;
+    color: white;
+}
+.eyebrow { margin: 0 0 10px; color: var(--green); font-size: 0.75rem; font-weight: 800; letter-spacing: 0.22em; }
+.hero .eyebrow { color: #bfe8cd; }
+.hero h1 { max-width: 650px; margin: 0; font-family: Georgia, serif; font-size: clamp(3.8rem, 8vw, 7rem); line-height: 0.86; letter-spacing: -0.05em; }
+.hero h1 span { color: #ccebd5; }
+.hero-copy { max-width: 580px; margin: 24px 0 18px; font-size: 1.12rem; line-height: 1.7; color: #edf7f1; }
+.hero-link { display: inline-block; color: white; font-weight: 800; text-decoration: none; border-bottom: 2px solid #ccebd5; padding-bottom: 4px; }
+.hero-link:hover { color: #ccebd5; }
+
+.gallery-section { padding-top: 80px; padding-bottom: 90px; }
+.section-heading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 38px; }
+.section-heading h2 { margin: 0; color: var(--green-dark); font-family: Georgia, serif; font-size: clamp(2.5rem, 5vw, 4.5rem); }
+.chapter-count { padding: 9px 16px; border: 1px solid #bad6c5; border-radius: 999px; color: var(--green); font-weight: 800; }
+
+.career-card { height: 100%; overflow: hidden; border: 1px solid #dde9e1; border-radius: 16px; background: white; box-shadow: 0 14px 40px rgba(27, 84, 53, 0.08); transition: transform 0.25s ease, box-shadow 0.25s ease; }
+.career-card:hover { transform: translateY(-8px); box-shadow: 0 22px 55px rgba(27, 84, 53, 0.16); }
+.card-image { display: block; position: relative; height: 420px; overflow: hidden; background: var(--green-light); }
+.card-image img { width: 100%; height: 100%; object-fit: cover; filter: saturate(0.92) contrast(1.05); transition: transform 0.5s ease; }
+.career-card:hover .card-image img { transform: scale(1.035); }
+.year { position: absolute; right: 18px; bottom: 18px; min-width: 82px; padding: 10px 12px; border-radius: 7px; background: var(--green); color: white; text-align: center; font-size: 1.25rem; font-weight: 900; }
+.card-body { min-height: 285px; padding: 28px 30px; border-top: 5px solid var(--green); }
+.club { margin: 0 0 8px; color: var(--green); font-size: 0.75rem; font-weight: 900; letter-spacing: 0.16em; }
+.card-body h3 { margin: 0 0 14px; color: #183127; font-family: Georgia, serif; font-size: 2rem; }
+.card-body p:not(.club) { margin: 0 0 18px; color: #617066; line-height: 1.75; }
+.story-link { color: var(--green); font-weight: 800; text-decoration: none; }
+.story-link:hover { color: var(--green-dark); }
+
+.external-links { margin-top: 70px; padding: 38px 24px; border: 1px solid #c9dfd1; border-radius: 14px; background: white; text-align: center; }
+.external-links p { color: var(--green); font-weight: 900; letter-spacing: 0.16em; }
+.external-links a { color: var(--green-dark); font-weight: 800; text-decoration: none; border: 1px solid #bbd4c4; border-radius: 999px; padding: 10px 18px; }
+.external-links a:hover { background: var(--green); border-color: var(--green); color: white; }
+
+footer { padding: 28px 0; background: var(--green-dark); color: #d4e7da; }
+.footer-links { display: flex; gap: 22px; }
+.footer-links a { color: white; text-decoration: none; font-weight: 700; }
+.footer-links a:hover { color: #ccebd5; }
+
+@media (max-width: 767px) {
+    .hero { min-height: 500px; }
+    .section-heading { align-items: start; }
+    .chapter-count { display: none; }
+    .gallery-section { padding-top: 55px; }
+    .card-image { height: 310px; }
+    .card-body { min-height: 0; padding: 24px; }
+}
