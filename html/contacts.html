@@ -1,14 +1,132 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Контакти / Відгук</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="../css/contacts.css">
 </head>
 <body>
-    
+    <nav class="navbar navbar-expand-md navbar-light bg-white shadow-sm" aria-label="Навігація">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">CR7</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Відкрити навігацію">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavigation">
+                <ul class="navbar-nav ms-auto mb-2 mb-md-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Головна</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">Про нас</a></li>
+                    <li class="nav-item"><a class="nav-link" href="facts.html">Факти</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Галерея</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="contacts.html">Контакти</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-wrapper">
+
+        <div class="pitch-ring pitch-ring-left"></div>
+        <div class="pitch-ring pitch-ring-right"></div>
+
+        <div class="container py-5">
+            <div class="row g-4 align-items-stretch justify-content-center">
+                <div class="col-lg-7">
+                    <section class="feedback-card h-100">
+                        <div class="number-seven" aria-label="Номер 7">7</div>
+                        <div class="football-teams">
+                            <span>PORTUGAL</span>
+                            <b>★</b>
+                            <span>REAL MADRID</span>
+                        </div>
+
+                        <header class="text-center mb-4">
+                            <p class="section-label mb-2">Звʼяжіться з нами</p>
+                            <h1 class="fw-bold mb-2">Контакти / Відгук</h1>
+                            <p class="text-secondary mb-0">Напишіть нам — ми будемо раді почути вашу думку.</p>
+                        </header>
+                        <form class="feedback-form" action="#" method="post">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="name" class="form-label">Імʼя</label>
+                                    <input type="text" class="form-control" id="name" name="name" placeholder="Ваше імʼя" required>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email" name="email" placeholder="example@email.com" required>
+                                </div>
+
+                                <div class="col-12">
+                                    <label for="message" class="form-label">Повідомлення</label>
+                                    <textarea class="form-control" id="message" name="message" rows="5" placeholder="Напишіть ваше повідомлення" required></textarea>
+                                </div>
+
+                                <div class="col-12">
+                                    <label for="rating" class="form-label">Оцініть наш проєкт</label>
+                                    <select class="form-select" id="rating" name="rating" required>
+                                        <option value="" selected disabled>Оберіть оцінку</option>
+                                        <option value="1">1 — Погано</option>
+                                        <option value="2">2 — Слабко</option>
+                                        <option value="3">3 — Задовільно</option>
+                                        <option value="4">4 — Добре</option>
+                                        <option value="5">5 — Чудово</option>
+                                    </select>
+                                </div>
+
+                                <div class="col-12">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="agreement" name="agreement" required>
+                                        <label class="form-check-label" for="agreement">
+                                            Я погоджуюсь на обробку персональних даних
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 text-center mt-4">
+                                    <button type="submit" class="btn btn-primary px-5 py-2 fw-semibold">Надіслати — SIUU!</button>
+                                </div>
+                            </div>
+                        </form>
+                    </section>
+                </div>
+
+                <aside class="col-lg-4">
+                    <div class="legend-card h-100">
+                        <div class="legend-glow"></div>
+                        <p class="legend-label">A LENDA</p>
+                        <div class="legend-number">
+                            <span>CR</span>
+                            <strong>7</strong>
+                        </div>
+                        <h2>Cristiano Ronaldo</h2>
+                        <p class="legend-quote" lang="pt">«Os sonhos não trabalham — mas só se tornam realidade quando trabalhamos por eles»</p>
+
+                        <div class="legend-stats">
+                            <div>
+                                <strong>5×</strong>
+                                <span lang="pt">Bola de Ouro</span>
+                            </div>
+                            <div>
+                                <strong>7</strong>
+                                <span lang="pt">Número lendário</span>
+                            </div>
+                        </div>
+
+                        <div class="legend-footer">
+                            <span>🇵🇹</span>
+                            <p lang="pt">Portugal</p>
+                            <b>★</b>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
