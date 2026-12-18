@@ -1,0 +1,170 @@
+:root {
+    --green: #08783f;
+    --green-dark: #06482b;
+    --green-light: #dff3e7;
+    --cream: #f7faf7;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: var(--cream);
+    color: #183127;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.navbar {
+    background: rgba(255, 255, 255, 0.97);
+    border-bottom: 1px solid #dde8e1;
+}
+
+.navbar-brand { color: var(--green-dark); letter-spacing: 0.06em; }
+.navbar-brand:hover { color: var(--green); }
+.brand-mark {
+    display: inline-grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    margin-right: 7px;
+    border-radius: 50%;
+    background: var(--green);
+    color: white;
+}
+.nav-link { color: #4a6356; font-weight: 700; margin-left: 10px; }
+.nav-link:hover, .navbar-nav .nav-link.active { color: var(--green) !important; }
+.navbar-toggler { border-color: #aabeb2; }
+.navbar-toggler-icon { filter: invert(30%) sepia(55%) saturate(700%) hue-rotate(105deg); }
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(6, 72, 43, 0.96) 0%, rgba(8, 120, 63, 0.78) 52%, rgba(8, 120, 63, 0.18) 100%),
+        url("../images/ronaldo-hero.jpg") center 28% / cover no-repeat;
+    color: white;
+}
+
+.hero-content { padding-top: 70px; padding-bottom: 70px; }
+.eyebrow {
+    margin: 0 0 10px;
+    color: var(--green);
+    font-size: 0.75rem;
+    font-weight: 900;
+    letter-spacing: 0.2em;
+}
+.hero .eyebrow { color: #ccebd5; }
+.hero h1 {
+    max-width: 700px;
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: clamp(4rem, 9vw, 7.5rem);
+    line-height: 0.85;
+    letter-spacing: -0.05em;
+}
+.hero h1 span { color: #ccebd5; }
+.hero-intro {
+    max-width: 620px;
+    margin: 28px 0 24px;
+    color: #edf7f1;
+    font-size: 1.12rem;
+    line-height: 1.75;
+}
+.hero-button {
+    min-width: 170px;
+    border: 0;
+    border-radius: 999px;
+    color: var(--green-dark);
+    font-weight: 900;
+    padding: 13px 22px;
+}
+.hero-button:hover { background: var(--green-light); color: var(--green-dark); }
+
+.main-section { padding-top: 75px; padding-bottom: 85px; }
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 34px;
+}
+.section-heading h2 {
+    margin: 0;
+    color: var(--green-dark);
+    font-family: Georgia, serif;
+    font-size: clamp(2.4rem, 5vw, 4.2rem);
+}
+.chapter-count {
+    padding: 9px 16px;
+    border: 1px solid #bad6c5;
+    border-radius: 999px;
+    color: var(--green);
+    font-weight: 800;
+}
+
+.fact-card {
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid #dbe8df;
+    border-radius: 16px;
+    background: white;
+    box-shadow: 0 14px 40px rgba(27, 84, 53, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.fact-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 22px 55px rgba(27, 84, 53, 0.16);
+}
+.card-icon {
+    min-height: 150px;
+    display: grid;
+    place-items: center;
+    background: var(--green-light);
+    color: var(--green);
+    font-family: Georgia, serif;
+    font-size: 4.5rem;
+    font-weight: 800;
+}
+.fact-card .card-body { min-height: 260px; padding: 25px; border-top: 5px solid var(--green); }
+.card-label {
+    margin: 0 0 8px;
+    color: var(--green);
+    font-size: 0.72rem;
+    font-weight: 900;
+    letter-spacing: 0.14em;
+}
+.fact-card h3 { margin: 0 0 12px; color: #183127; font-family: Georgia, serif; font-size: 1.55rem; }
+.fact-card p:not(.card-label) { min-height: 95px; margin: 0 0 14px; color: #617066; line-height: 1.65; }
+.card-link { color: var(--green); font-weight: 800; text-decoration: none; }
+.card-link:hover { color: var(--green-dark); }
+
+.journey-banner {
+    margin-top: 70px;
+    min-height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 45px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, var(--green-dark), var(--green));
+    color: white;
+}
+.journey-banner .eyebrow { color: #bfe8cd; }
+.journey-banner h2 { margin: 0; font-family: Georgia, serif; font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1.05; }
+.journey-button { border: 2px solid white; border-radius: 999px; color: white; font-weight: 900; padding: 12px 20px; white-space: nowrap; }
+.journey-button:hover { background: white; color: var(--green-dark); }
+
+footer { padding: 28px 0; background: var(--green-dark); color: #d4e7da; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 20px; }
+.footer-links a { color: white; text-decoration: none; font-weight: 700; }
+.footer-links a:hover { color: #ccebd5; }
+
+@media (max-width: 767px) {
+    .hero { min-height: 520px; }
+    .hero h1 { font-size: clamp(3.5rem, 16vw, 5.5rem); }
+    .section-heading { align-items: start; }
+    .chapter-count { display: none; }
+    .main-section { padding-top: 55px; }
+    .journey-banner { flex-direction: column; align-items: start; padding: 32px 25px; }
+}
